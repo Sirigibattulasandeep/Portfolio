@@ -3,556 +3,210 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Sirigibattula Sandeep | Portfolio</title>
-
-    <style>
-        :root {
-            --paper: #f6f4ef;
-            --ink: #20241f;
-            --muted: #596158;
-            --line: #d8dcd2;
-            --green: #426b52;
-        }
-
-        * {
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            margin: 0;
-            background: var(--paper);
-            color: var(--ink);
-            font: 16px/1.6 system-ui, sans-serif;
-        }
-
-        .wrap {
-            width: min(1080px, calc(100% - 44px));
-            margin: auto;
-        }
-
-        a {
-            color: var(--green);
-        }
-
-        /* Header and Navigation */
-
-        header,
-        footer {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 20px;
-            padding: 20px 0;
-        }
-
-        header {
-            border-bottom: 1px solid var(--line);
-        }
-
-        .brand {
-            font-weight: 750;
-            text-decoration: none;
-            color: var(--ink);
-            font-size: 24px;
-        }
-
-        nav,
-        .actions,
-        .skills {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 16px;
-            align-items: center;
-        }
-
-        nav a,
-        .actions a {
-            text-decoration: none;
-            font-weight: 600;
-        }
-
-        nav a:hover {
-            color: var(--ink);
-        }
-
-        /* Hero Section */
-
-        .hero {
-            padding: 95px 0 85px;
-            display: grid;
-            grid-template-columns: 1fr 280px;
-            align-items: center;
-            gap: 40px;
-        }
-
-        .profile-photo {
-            width: 100%;
-            aspect-ratio: 1;
-            object-fit: cover;
-            border-radius: 50%;
-            border: 5px solid var(--line);
-        }
-
-        .eyebrow {
-            color: var(--green);
-            font-size: 13px;
-            font-weight: 700;
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-        }
-
-        h1 {
-            font-size: clamp(42px, 8vw, 86px);
-            line-height: 1.03;
-            letter-spacing: -0.065em;
-            margin: 16px 0 22px;
-            max-width: 850px;
-        }
-
-        h2 {
-            font-size: clamp(30px, 5vw, 46px);
-            letter-spacing: -0.05em;
-            line-height: 1.1;
-            margin: 0 0 22px;
-        }
-
-        .intro {
-            max-width: 650px;
-            font-size: 20px;
-            color: var(--muted);
-        }
-
-        .actions {
-            margin-top: 30px;
-        }
-
-        .primary {
-            background: var(--ink);
-            color: white;
-            border-radius: 30px;
-            padding: 12px 22px;
-        }
-
-        .primary:hover {
-            background: var(--green);
-        }
-
-        /* General Sections */
-
-        section {
-            padding: 60px 0;
-            border-top: 1px solid var(--line);
-        }
-
-        /* About Section */
-
-        .about {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 45px;
-        }
-
-        .about p {
-            margin: 0;
-            color: var(--muted);
-            font-size: 18px;
-        }
-
-        dl {
-            margin: 0;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 16px;
-        }
-
-        dl div {
-            border-top: 1px solid var(--line);
-            padding-top: 10px;
-        }
-
-        dt {
-            font-size: 13px;
-            color: var(--muted);
-        }
-
-        dd {
-            margin: 0;
-            font-weight: 600;
-        }
-
-        /* Cards */
-
-        .card {
-            padding: 26px;
-            border: 1px solid var(--line);
-            background: #ffffff60;
-            border-radius: 14px;
-        }
-
-        .card h3 {
-            font-size: 26px;
-            margin: 12px 0 6px;
-        }
-
-        .card p {
-            color: var(--muted);
-        }
-
-        /* Skills */
-
-        .skill {
-            border: 1px solid var(--line);
-            border-radius: 25px;
-            padding: 8px 16px;
-        }
-
-        /* Footer */
-
-        footer {
-            border-top: 1px solid var(--line);
-            color: var(--muted);
-            font-size: 14px;
-        }
-
-        /* Mobile Layout */
-
-        @media (max-width: 700px) {
-            header,
-            footer {
-                align-items: flex-start;
-                flex-direction: column;
-                gap: 10px;
-            }
-
-            .hero {
-                padding: 55px 0;
-                grid-template-columns: 1fr;
-                gap: 24px;
-            }
-
-            .profile-photo {
-                width: 180px;
-            }
-
-            .about {
-                grid-template-columns: 1fr;
-                gap: 24px;
-            }
-
-            section {
-                padding: 40px 0;
-            }
-        }
-    </style>
+    <meta name="description" content="Sirigibattula Sandeep's student portfolio">
+    <meta name="author" content="Sirigibattula Sandeep">
+    <title>Sirigibattula Sandeep | Developer Portfolio</title>
 </head>
 
 <body>
 
-    <!-- HEADER -->
+    <!-- Header and Navigation -->
+    <header id="home">
+        <h1>Sandeep<span>.</span></h1>
+        <p>Aspiring AI/ML Engineer</p>
 
-    <header class="wrap" id="home">
-
-        <a class="brand" href="#home">
-            Sandeep.
-        </a>
-
-        <nav aria-label="Main navigation">
-            <a href="#about">About</a>
-            <a href="#education">Education</a>
-            <a href="#projects">Projects</a>
-            <a href="#skills">Skills</a>
+        <nav aria-label="Main Navigation">
+            <a href="#home">Home</a> |
+            <a href="#about">About</a> |
+            <a href="#education">Education</a> |
+            <a href="#skills">Skills</a> |
+            <a href="#projects">Projects</a> |
+            <a href="#journey">Journey</a> |
+            <a href="#resume">Resume</a> |
             <a href="#contact">Contact</a>
         </nav>
-
+        <hr>
     </header>
 
     <main>
 
-        <!-- HERO SECTION -->
+        <!-- Hero Section -->
+        <section aria-labelledby="hero-title">
+            <p>WELCOME TO MY PORTFOLIO</p>
+            <h1 id="hero-title">Hi, I'm <strong>Sirigibattula Sandeep</strong></h1>
+            <h2>Aspiring AI/ML Engineer</h2>
 
-        <div class="wrap hero">
+            <p>
+                I'm a second-year AI &amp; ML student at St. Mary's Group
+                of Institutions, Hyderabad. I enjoy learning programming
+                and working on projects with my team.
+            </p>
 
-            <div>
+            <p>My goal is to become an AI/ML Engineer.</p>
 
-                <div class="eyebrow">
-                    AI &amp; ML Student
-                </div>
+            <p>
+                <a href="#projects">Explore My Projects →</a> |
+                <a href="#contact">Get In Touch →</a>
+            </p>
+        </section>
+        <hr>
 
-                <h1>
-                    Hi, I’m Sirigibattula Sandeep.
-                </h1>
-
-                <p class="intro">
-                    I’m a second-year AI &amp; ML student in Hyderabad,
-                    working toward becoming an AI/ML Engineer.
-                    I enjoy learning programming and building projects
-                    with my team.
-                </p>
-
-                <div class="actions">
-
-                    <a class="primary" href="#projects">
-                        Explore my projects
-                    </a>
-
-                </div>
-
-            </div>
-
-            <img class="profile-photo"
-                 src="profile.jpg"
-                 alt="Sirigibattula Sandeep">
-
-        </div>
-
-        <!-- ABOUT SECTION -->
-
+        <!-- About Section -->
         <section id="about">
+            <h2>About Me</h2>
+            <p>A little introduction about myself.</p>
 
-            <div class="wrap">
+            <figure>
+                <img src="profile.jpg" alt="Sirigibattula Sandeep - Profile Photo" width="200">
+                <figcaption>Sirigibattula Sandeep</figcaption>
+            </figure>
 
-                <h2>About me</h2>
+            <p>
+                I'm developing my programming skills and participated
+                in a hackathon where I built CIPHER with my team.
+            </p>
 
-                <div class="about">
-
-                    <p>
-                        I’m studying AI &amp; ML at
-                        St. Mary’s Group of Institutions, Hyderabad.
-                        I’m developing my programming skills and
-                        have participated in a hackathon with a team.
-                    </p>
-
-                    <dl>
-
-                        <div>
-                            <dt>Current year</dt>
-                            <dd>2nd Year</dd>
-                        </div>
-
-                        <div>
-                            <dt>Specialization</dt>
-                            <dd>AI &amp; ML</dd>
-                        </div>
-
-                        <div>
-                            <dt>Location</dt>
-                            <dd>Hyderabad, India</dd>
-                        </div>
-
-                        <div>
-                            <dt>Career goal</dt>
-                            <dd>AI/ML Engineer</dd>
-                        </div>
-
-                    </dl>
-
-                </div>
-
-            </div>
-
+            <h3>Personal Information</h3>
+            <ul>
+                <li><strong>Name:</strong> Sirigibattula Sandeep</li>
+                <li><strong>Study:</strong> AI &amp; ML</li>
+                <li><strong>Current Year:</strong> 2nd Year</li>
+                <li><strong>Location:</strong> Hyderabad, India</li>
+                <li><strong>Career Goal:</strong> AI/ML Engineer</li>
+            </ul>
         </section>
+        <hr>
 
-        <!-- EDUCATION SECTION -->
-
+        <!-- Education Section -->
         <section id="education">
+            <h2>My Education</h2>
 
-            <div class="wrap">
+            <article>
+                <h3>St. Mary's Group of Institutions</h3>
+                <p>Hyderabad · AI &amp; ML · Second year</p>
+            </article>
 
-                <h2>Education</h2>
+            <article>
+                <h3>11th &amp; 12th (Inter)</h3>
+                <p>Narayana Junior College</p>
+                <p>Alwal, Hyderabad</p>
+            </article>
 
-                <div class="card">
-
-                    <div class="eyebrow">
-                        Currently studying
-                    </div>
-
-                    <h3>
-                        St. Mary’s Group of Institutions
-                    </h3>
-
-                    <p>
-                        Hyderabad · AI &amp; ML · Second year
-                    </p>
-
-                </div>
-
-                <div class="card" style="margin-top:16px">
-
-                    <div class="eyebrow">
-                        11th &amp; 12th (Inter)
-                    </div>
-
-                    <h3>
-                        Narayana Junior College
-                    </h3>
-
-                    <p>
-                        Alwal, Hyderabad
-                    </p>
-
-                </div>
-
-                <div class="card" style="margin-top:16px">
-
-                    <div class="eyebrow">
-                        10th Class
-                    </div>
-
-                    <h3>
-                        Narayana High School
-                    </h3>
-
-                    <p>
-                        Alwal, Hyderabad
-                    </p>
-
-                </div>
-
-            </div>
-
+            <article>
+                <h3>10th Class</h3>
+                <p>Narayana High School</p>
+                <p>Alwal, Hyderabad</p>
+            </article>
         </section>
+        <hr>
 
-        <!-- PROJECTS SECTION -->
-
-        <section id="projects">
-
-            <div class="wrap">
-
-                <h2>Projects</h2>
-
-                <article class="card">
-
-                    <div class="eyebrow">
-                        01 / Hackathon
-                    </div>
-
-                    <h3>CIPHER</h3>
-
-                    <p>
-                        A project created with my team
-                        during a hackathon.
-                    </p>
-
-                    <a href="https://github.com/Sirigibattulasandeep/CIPHER"
-                       target="_blank"
-                       rel="noopener noreferrer">
-
-                        View project on GitHub ↗
-
-                    </a>
-
-                </article>
-
-            </div>
-
-        </section>
-
-        <!-- SKILLS SECTION -->
-
+        <!-- Skills Section -->
         <section id="skills">
-
-            <div class="wrap">
-
-                <h2>Programming skills</h2>
-
-                <div class="skills">
-
-                    <span class="skill">C</span>
-
-                    <span class="skill">Java</span>
-
-                    <span class="skill">Python</span>
-
-                    <span class="skill">HTML</span>
-
-                </div>
-
-            </div>
-
+            <h2>Technical Skills</h2>
+            <ul>
+                <li>C</li>
+                <li>Java</li>
+                <li>Python</li>
+                <li>HTML</li>
+            </ul>
         </section>
+        <hr>
 
-        <!-- CONTACT SECTION -->
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>My Projects</h2>
 
+            <article>
+                <h3>CIPHER</h3>
+                <p>A project I built with my team during a hackathon.</p>
+
+                <a href="https://github.com/Sirigibattulasandeep/CIPHER"
+                   target="_blank" rel="noopener noreferrer">
+                    View GitHub Repository ↗
+                </a>
+            </article>
+        </section>
+        <hr>
+
+        <!-- Learning Journey -->
+        <section id="journey">
+            <h2>Currently Exploring</h2>
+            <p>My continuous learning journey.</p>
+
+            <article>
+                <h3>Python Programming</h3>
+                <p>Strengthening programming fundamentals and improving Python coding skills.</p>
+            </article>
+
+            <article>
+                <h3>Data Structures and Algorithms</h3>
+                <p>Practicing coding problems and developing logical thinking and problem-solving abilities.</p>
+            </article>
+
+            <article>
+                <h3>Artificial Intelligence and Machine Learning</h3>
+                <p>Understanding AI/ML fundamentals and exploring real-world applications.</p>
+            </article>
+
+            <article>
+                <h3>Software Development</h3>
+                <p>Building practical applications and improving software development skills.</p>
+            </article>
+        </section>
+        <hr>
+
+        <!-- Resume Section -->
+        <section id="resume">
+            <h2>My Resume</h2>
+            <p>Resume coming soon.</p>
+        </section>
+        <hr>
+
+        <!-- Contact Section -->
         <section id="contact">
+            <h2>Let's Connect</h2>
+            <p>Have an opportunity, project idea or just want to connect? I'd love to hear from you.</p>
 
-            <div class="wrap">
+            <h3>Contact Information</h3>
+            <address>
+                <p><strong>Name:</strong> Sirigibattula Sandeep</p>
+                <p>
+                    <strong>Email:</strong>
+                    <a href="mailto:sirigibattulasandeep@gmail.com">
+                        sirigibattulasandeep@gmail.com
+                    </a>
+                </p>
+                <p><strong>Phone:</strong> <a href="tel:+919014224854">9014224854</a></p>
+                <p><strong>Location:</strong> Alwal, Hyderabad, Telangana, India</p>
+            </address>
 
-                <h2>Contact</h2>
-
-                <div class="card">
-
-                    <p>
-                        Get in touch with me.
-                    </p>
-
-                    <p>
-                        Mobile:
-                        <a href="tel:+919014224854">
-                            +91 9014224854
-                        </a>
-                    </p>
-
-                    <p>
-                        Email:
-                        <a href="mailto:sirigibattulasandeep@gmail.com">
-                            sirigibattulasandeep@gmail.com
-                        </a>
-                    </p>
-
-                    <div class="actions">
-
-                        <a class="primary"
-                           href="https://github.com/Sirigibattulasandeep"
-                           target="_blank"
-                           rel="noopener noreferrer">
-
-                            GitHub ↗
-
-                        </a>
-
-                        <a class="primary"
-                           href="https://www.linkedin.com/in/sandeep-sirigibattula-605916383/"
-                           target="_blank"
-                           rel="noopener noreferrer">
-
-                            LinkedIn ↗
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
+            <h3>Social Profiles</h3>
+            <ul>
+                <li>
+                    <a href="https://github.com/Sirigibattulasandeep"
+                       target="_blank" rel="noopener noreferrer">
+                        GitHub Profile
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.linkedin.com/in/sandeep-sirigibattula-605916383/"
+                       target="_blank" rel="noopener noreferrer">
+                        LinkedIn Profile
+                    </a>
+                </li>
+            </ul>
         </section>
 
     </main>
+    <hr>
 
-    <!-- FOOTER -->
-
-    <footer class="wrap">
-
-        <span>
-            © <span id="year">2026</span>
-            Sirigibattula Sandeep
-        </span>
-
-        <a href="#home">
-            Back to top ↑
-        </a>
-
+    <!-- Footer -->
+    <footer>
+        <h3>Sirigibattula Sandeep</h3>
+        <p>Aspiring AI/ML Engineer</p>
+        <p><a href="#home">Back to Top ↑</a></p>
+        <p>&copy; 2026 Sirigibattula Sandeep</p>
     </footer>
-
-    <script>
-        document.getElementById("year").textContent =
-            new Date().getFullYear();
-    </script>
 
 </body>
 </html>
