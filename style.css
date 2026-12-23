@@ -90,3 +90,11 @@ footer{display:flex;justify-content:space-between;gap:16px;padding:22px 0;font-s
 @keyframes portrait-enter{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
 .portrait.paused *,.portrait.paused .portrait-stage::before{animation-play-state:paused!important}
 @media(prefers-reduced-motion:reduce){.portrait *,.portrait-stage::before{animation:none!important;transition:none!important}}
+.portrait-stage{width:54%;aspect-ratio:4/5}
+.portrait-frame{aspect-ratio:4/5;border-radius:18px}
+.portrait-frame img{border-radius:14px;object-fit:cover}
+.section{grid-template-columns:minmax(0,1fr);gap:18px;max-width:900px;margin-inline:auto}
+.section>.section-tag{display:flex;align-items:center;gap:16px;padding-top:0}
+.section>.section-tag::after{content:"";height:1px;background:var(--rule);flex:1}
+.section-body{min-width:0;width:100%}
+
