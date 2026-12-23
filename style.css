@@ -90,7 +90,3 @@ footer{display:flex;justify-content:space-between;gap:16px;padding:22px 0;font-s
 @keyframes portrait-enter{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
 .portrait.paused *,.portrait.paused .portrait-stage::before{animation-play-state:paused!important}
 @media(prefers-reduced-motion:reduce){.portrait *,.portrait-stage::before{animation:none!important;transition:none!important}}
-.portrait-stage{width:82%}
-.portrait-stage::before{inset:12%;filter:blur(34px);opacity:.65}
-.portrait-frame{padding:0;background:none;box-shadow:none;border-radius:0}
-.portrait-frame img{border-radius:0;clip-path:url(#portrait-cutout);filter:drop-shadow(0 8px 10px #100b2355)}
