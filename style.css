@@ -101,6 +101,9 @@ footer{display:flex;justify-content:space-between;gap:16px;padding:22px 0;font-s
 .youtube-art{background-color:#251919;color:#fff3ef;align-content:center;gap:12px}
 .youtube-art b{font-size:clamp(35px,6vw,80px);line-height:1}
 .play-icon{display:grid;place-items:center;background:#ef302b;color:white;width:68px;height:46px;border-radius:14px;font-size:22px;padding-left:3px;box-shadow:0 0 35px #ef302b65}
+.youtube-logo{display:flex;align-items:center;gap:clamp(10px,2vw,24px)}
+.youtube-logo svg{width:clamp(52px,8vw,110px);height:auto;filter:drop-shadow(0 0 18px #ff003344)}
+.youtube-art .youtube-logo b{letter-spacing:-.065em}
 .project-info .actions{margin-top:18px}
 .project-info .actions .primary{margin-top:0}
 
